@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(120deg, #eef1f7 0%, #ffffff 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .login-card {
+      width: 380px;
+      background: #fff;
+      padding: 40px;
+      border-radius: 18px;
+      box-shadow: 0px 8px 25px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .logo {
+      font-size: 32px;
+      font-weight: 700;
+      color: #6c2dff;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      margin: 0;
+      margin-bottom: 25px;
+      font-weight: 600;
+      color: #3a3a3a;
+      font-size: 24px;
+    }
+
+    label {
+      font-size: 14px;
+      color: #666;
+      display: block;
+      text-align: left;
+      margin-bottom: 5px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+      margin-bottom: 15px;
+      box-sizing: border-box;
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 12px;
+      background: #2a68ff;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 5px;
+      transition: background .25s;
+    }
+
+    .login-btn:hover { background: #194ec4; }
+
+    .forgot {
+      display: block;
+      text-align: right;
+      margin-bottom: 15px;
+      font-size: 13px;
+      text-decoration: none;
+      color: #2a68ff;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="login-card">
+    <div class="logo" style="color:#d71313;">DigitalTrack</div>
+    
+    
+    <div class="logo">Your greytHR Portal</div>
+
+    <h3>Hello there! 👋</h3>
+
+    <form method="POST" action="#">
+      <label>Login ID</label>
+      <input type="text" placeholder="Employee No" required>
+
+      <label>Password</label>
+      <input type="password" placeholder="Password" required>
+
+      <a href="#" class="forgot">Forgot password?</a>
+
+      <button class="login-btn" type="submit">Login</button>
+    </form>
+  </div>
+</body>
+</html>
